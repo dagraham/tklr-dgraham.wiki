@@ -22,7 +22,7 @@ Welcome to the **Tklr** Wiki!
 
 ## 📚 Wiki Pages
 
-Here’s what you’ll (eventually) find in this documentation:
+Here’s what you’ll find in this documentation:
 
 - [[Next Discussion]]  
   What's next?
