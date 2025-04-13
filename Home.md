@@ -1,48 +1,49 @@
 # 🧱 Tklr - Task Management System
 
-Welcome to the documentation for **Tklr** — a flexible, terminal-based scheduler designed for planning and reusing complex tasks with shared prerequisites.
-
-This system is ideal for personal or collaborative planning where tasks often share dependencies (like "get gas" before driving anywhere), and you want to avoid repeating yourself.
+Welcome to the **Tklr** Wiki!
 
 ---
 
 ## 🚀 Key Features
 
-- **Label-based job reuse**  
-  Define a job once with a label (e.g., `&l groceries`) and inject it wherever it's needed.
+- **Taskwarrior urgency ranking**
+  Using scheduled date, priority, age, tags, ...
 
-- **Subtree injection**  
+- **Tasks with component jobs** 
   Reuse entire job trees as prerequisites for other jobs (e.g., shared setup steps).
 
-- **Terminal-first interface**  
-  Optimized for speed and clarity with keyboard commands and scrollable views.
+- **DateUtil based recurrence and datetime parsing** 
+  E.g., presidential election day: `@s nov 1 2020 @r y &i 4 &M 11 &m 2, 3, 4, 5, 6, 7, 8 &w tu` - every 4th year on the first Tuesday after a Monday in November.
+`
 
-- **Dependency resolution**  
-  Automatically expands tasks into a complete execution sequence with all prerequisites resolved.
+- **etm task entry**
 
 ---
 
 ## 📚 Wiki Pages
 
-Here’s what you’ll find in this documentation:
+Here’s what you’ll (eventually) find in this documentation:
+
+- [[Next]]
+  Discussion about What needs to be done
 
 - [[Getting Started]]  
-  Set up the project, run your first job tree, and understand the basics.
+  TBD
 
 - [[Features]]  
-  A deep dive into job labels, subtree injection, and the job execution model.
+  TBD
 
 - [[Architecture]]  
-  MVC overview, data structures, and how jobs are modeled and resolved.
+  TBD
 
 - [[User Guide]]  
-  Hands-on examples: defining jobs, assigning labels, reusing tasks, keyboard shortcuts.
+  TBD
 
 - [[Testing & Debugging]]  
-  Tips for testing job trees, edge case handling, and debugging dependency logic.
+  TBD
 
 - [[Roadmap]]  
-  Features in progress, potential enhancements, and ideas from the community.
+  TBD
 
 ---
 
