@@ -24,7 +24,7 @@ Welcome to the **Tklr** Wiki!
 
 Here’s what you’ll find in this documentation:
 
-- [[Next Discussion]]  
+- [[What's Next for Tklr]]  
   What's next?
 
 - [[Getting Started]]  
