@@ -1,6 +1,6 @@
 # 🧱 Tklr - Task Management System
 
-Welcome to the documentation for the **Tklr✱* — a flexible, terminal-based scheduler designed for planning and reusing complex tasks with shared prerequisites.
+Welcome to the documentation for **Tklr** — a flexible, terminal-based scheduler designed for planning and reusing complex tasks with shared prerequisites.
 
 This system is ideal for personal or collaborative planning where tasks often share dependencies (like "get gas" before driving anywhere), and you want to avoid repeating yourself.
 
