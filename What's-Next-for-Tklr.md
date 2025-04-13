@@ -1,5 +1,3 @@
-# 📍 What's Next for Tklr
-
 This page collects ideas, proposals, and roadmap plans for the future of **Tklr**. Whether you're thinking about small tweaks, big features, or open-ended questions, this is the place to document them.
 
 ---
