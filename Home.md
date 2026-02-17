@@ -6,15 +6,12 @@ This wiki is a **curated starting point**:
 - use it to find the right docs quickly
 - use it to find where to ask questions or report issues
 
-The full reference documentation lives in the project README (also published at the project site).
+The full reference documentation lives in the project [README](https://dagraham.github.io/tklr-dgraham/) (also published at the project site).
 
 ## Start Here
 
-- [Getting Started (README)](https://github.com/dagraham/tklr-dgraham#getting-started)
-- [Installation (README)](https://github.com/dagraham/tklr-dgraham#installation)
-- [Usage (README)](https://github.com/dagraham/tklr-dgraham#usage)
-- [Examples (README)](https://github.com/dagraham/tklr-dgraham#examples)
-- [Troubleshooting (README)](https://github.com/dagraham/tklr-dgraham#troubleshooting)
+- [Getting Started (README)](https://dagraham.github.io/tklr-dgraham/#3-getting-started)
+- [Examples (README)](https://dagraham.github.io/tklr-dgraham/#12-reminders-to-suit-the-purpose)
 
 ## Participate
 
@@ -23,11 +20,8 @@ The full reference documentation lives in the project README (also published at 
 
 ## Documentation Source of Truth
 
-- Main docs (canonical): [`README.md`](https://github.com/dagraham/tklr-dgraham/blob/master/README.md)
-- Published docs view: https://dagraham.github.io/tklr-dgraham/
+- Main docs: [README](https://dagraham.github.io/tklr-dgraham/)
 
 ---
 
-If a discussion produces a useful answer, consider opening an issue or PR to improve the README so future users can find it faster.
-
-_Last modified: {{LAST_MODIFIED}}_
+If a discussion produces a useful answer, consider opening an issue or pull request to improve the README so future users can find it faster.
